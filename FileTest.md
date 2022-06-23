@@ -14,53 +14,69 @@ PHPUnit\Framework\TestCase
 
 | Name | Description |
 |------|-------------|
-|[testBulkAddTagsSuccessful](#filetesttestbulkaddtagssuccessful)||
-|[testBulkAddTagsWhenFileIdsAreEmpty](#filetesttestbulkaddtagswhenfileidsareempty)||
-|[testBulkAddTagsWhenTagsAreEmpty](#filetesttestbulkaddtagswhentagsareempty)||
-|[testBulkFileDeleteWhenMissingFileIdsParameter](#filetesttestbulkfiledeletewhenmissingfileidsparameter)||
-|[testBulkFileDeleteWhenSuccessful](#filetesttestbulkfiledeletewhensuccessful)||
-|[testBulkRemoveTagsSuccessful](#filetesttestbulkremovetagssuccessful)||
-|[testBulkRemoveTagsWhenFileIdsAreEmpty](#filetesttestbulkremovetagswhenfileidsareempty)||
-|[testBulkRemoveTagsWhenTagsAreEmpty](#filetesttestbulkremovetagswhentagsareempty)||
-|[testCopyFileSuccessful](#filetesttestcopyfilesuccessful)||
-|[testCopyFileWhenDestinationIsEmpty](#filetesttestcopyfilewhendestinationisempty)||
-|[testCopyFileWhenSourceIsEmpty](#filetesttestcopyfilewhensourceisempty)||
-|[testDeleteFileWhenSuccessful](#filetesttestdeletefilewhensuccessful)||
-|[testDeprecatedBulkFileDeleteByIdsWhenSuccessful](#filetesttestdeprecatedbulkfiledeletebyidswhensuccessful)||
-|[testDeprecatedGetFileDetailsWithValidFileId](#filetesttestdeprecatedgetfiledetailswithvalidfileid)||
-|[testDeprecatedGetFileMetaDataDetails](#filetesttestdeprecatedgetfilemetadatadetails)||
-|[testDeprecatedPurgeCacheApi](#filetesttestdeprecatedpurgecacheapi)||
-|[testDeprecatedPurgeCacheApiStatusStatus](#filetesttestdeprecatedpurgecacheapistatusstatus)||
-|[testDeprecatedPurgeFileCacheApi](#filetesttestdeprecatedpurgefilecacheapi)||
-|[testDeprecatedPurgeFileCacheApiStatusStatus](#filetesttestdeprecatedpurgefilecacheapistatusstatus)||
-|[testDeprecatedUpdateFileDetailsWhenFileIDTagsAndCustomParameterIsPassed](#filetesttestdeprecatedupdatefiledetailswhenfileidtagsandcustomparameterispassed)||
-|[testGetDetailsWithEmptyFileId](#filetesttestgetdetailswithemptyfileid)||
-|[testGetFileDetailsWithValidFileId](#filetesttestgetfiledetailswithvalidfileid)||
-|[testGetFileMetaDataDetails](#filetesttestgetfilemetadatadetails)||
-|[testGetFileMetaDataDetailsWithEmptyFileId](#filetesttestgetfilemetadatadetailswithemptyfileid)||
-|[testGetFileMetadataFromRemoteURLWhenSuccessful](#filetesttestgetfilemetadatafromremoteurlwhensuccessful)||
-|[testGetFileMetadataFromRemoteURLWhenURLParamIsMissing](#filetesttestgetfilemetadatafromremoteurlwhenurlparamismissing)||
-|[testListFilesWithEmptyValidParameters](#filetesttestlistfileswithemptyvalidparameters)||
-|[testListFilesWithValidParameters](#filetesttestlistfileswithvalidparameters)||
-|[testMoveFileSuccessful](#filetesttestmovefilesuccessful)||
-|[testMoveFileWhenDestinationIsEmpty](#filetesttestmovefilewhendestinationisempty)||
-|[testMoveFileWhenSourceIsEmpty](#filetesttestmovefilewhensourceisempty)||
-|[testPurgeCache](#filetesttestpurgecache)||
-|[testPurgeFileCacheStatus](#filetesttestpurgefilecachestatus)||
-|[testPurgeFileCacheStatusWithoutRequestId](#filetesttestpurgefilecachestatuswithoutrequestid)||
-|[testPurgeFileCacheWithoutUrlPatrameter](#filetesttestpurgefilecachewithouturlpatrameter)||
-|[testRenameFileEmptyFilePath](#filetesttestrenamefileemptyfilepath)||
-|[testRenameFileEmptyNewFileName](#filetesttestrenamefileemptynewfilename)||
-|[testRenameFilePurgeCache](#filetesttestrenamefilepurgecache)||
-|[testRenameFilePurgeCacheFailed](#filetesttestrenamefilepurgecachefailed)||
-|[testRenameFilePurgeCacheFalse](#filetesttestrenamefilepurgecachefalse)||
-|[testRenameFileSuccess](#filetesttestrenamefilesuccess)||
-|[testUpdateFileDetailsWhenFileIDParameterIsNotPassed](#filetesttestupdatefiledetailswhenfileidparameterisnotpassed)||
-|[testUpdateFileDetailsWhenFileIDTagsAndCustomParameterIsPassed](#filetesttestupdatefiledetailswhenfileidtagsandcustomparameterispassed)||
-|[testUpdateFileDetailsWhenUpdateCustomCoordinatesAreInvalid](#filetesttestupdatefiledetailswhenupdatecustomcoordinatesareinvalid)||
-|[testUpdateFileDetailsWhenUpdateDataIsNotAnArray](#filetesttestupdatefiledetailswhenupdatedataisnotanarray)||
-|[testUpdateFileDetailsWhenUpdateDataTagIsInvalid](#filetesttestupdatefiledetailswhenupdatedatatagisinvalid)||
-|[testWhileDeletingMissingFileIdParameter](#filetesttestwhiledeletingmissingfileidparameter)||
+|[testBulkAddTags](#filetesttestbulkaddtags)||
+|[testBulkAddTagsMissingFileIds](#filetesttestbulkaddtagsmissingfileids)||
+|[testBulkAddTagsMissingTags](#filetesttestbulkaddtagsmissingtags)||
+|[testBulkAddTagsNonArrayFileId](#filetesttestbulkaddtagsnonarrayfileid)||
+|[testBulkAddTagsNonArrayTags](#filetesttestbulkaddtagsnonarraytags)||
+|[testBulkDeleteFiles](#filetesttestbulkdeletefiles)||
+|[testBulkDeleteFilesInvalidRequest](#filetesttestbulkdeletefilesinvalidrequest)||
+|[testBulkDeleteFilesMissingFileIds](#filetesttestbulkdeletefilesmissingfileids)||
+|[testBulkDeleteFilesNonArrayFileIds](#filetesttestbulkdeletefilesnonarrayfileids)||
+|[testBulkRemoveAITags](#filetesttestbulkremoveaitags)||
+|[testBulkRemoveAITagsMissingFileIds](#filetesttestbulkremoveaitagsmissingfileids)||
+|[testBulkRemoveAITagsMissingTags](#filetesttestbulkremoveaitagsmissingtags)||
+|[testBulkRemoveAITagsNonArrayFileId](#filetesttestbulkremoveaitagsnonarrayfileid)||
+|[testBulkRemoveAITagsNonArrayTags](#filetesttestbulkremoveaitagsnonarraytags)||
+|[testBulkRemoveTags](#filetesttestbulkremovetags)||
+|[testBulkRemoveTagsMissingFileIds](#filetesttestbulkremovetagsmissingfileids)||
+|[testBulkRemoveTagsMissingTags](#filetesttestbulkremovetagsmissingtags)||
+|[testBulkRemoveTagsNonArrayFileId](#filetesttestbulkremovetagsnonarrayfileid)||
+|[testBulkRemoveTagsNonArrayTags](#filetesttestbulkremovetagsnonarraytags)||
+|[testCopyFile](#filetesttestcopyfile)||
+|[testCopyFileInvalidParameter](#filetesttestcopyfileinvalidparameter)||
+|[testCopyFileMissingDestinationPath](#filetesttestcopyfilemissingdestinationpath)||
+|[testCopyFileMissingSourceFilePath](#filetesttestcopyfilemissingsourcefilepath)||
+|[testCopyFileNullIncludeVersions](#filetesttestcopyfilenullincludeversions)||
+|[testDeleteFileVersion](#filetesttestdeletefileversion)||
+|[testDeleteFileVersionWithMissingFileId](#filetesttestdeletefileversionwithmissingfileid)||
+|[testDeleteFileVersionWithMissingVisionId](#filetesttestdeletefileversionwithmissingvisionid)||
+|[testDeleteSingleFile](#filetesttestdeletesinglefile)||
+|[testDeleteSingleFileMissingFileId](#filetesttestdeletesinglefilemissingfileid)||
+|[testGetFileDetails](#filetesttestgetfiledetails)||
+|[testGetFileDetailsWithMissingFileId](#filetesttestgetfiledetailswithmissingfileid)||
+|[testGetFileMetadataUsingFileId](#filetesttestgetfilemetadatausingfileid)||
+|[testGetFileMetadataUsingFileIdWithMissingFileId](#filetesttestgetfilemetadatausingfileidwithmissingfileid)||
+|[testGetFileMetadataUsingRemoteURL](#filetesttestgetfilemetadatausingremoteurl)||
+|[testGetFileMetadataUsingRemoteURLInvalidURL](#filetesttestgetfilemetadatausingremoteurlinvalidurl)||
+|[testGetFileMetadataUsingRemoteURLMissingURL](#filetesttestgetfilemetadatausingremoteurlmissingurl)||
+|[testGetFileVersionDetails](#filetesttestgetfileversiondetails)||
+|[testGetFileVersionDetailsWithMissingFileId](#filetesttestgetfileversiondetailswithmissingfileid)||
+|[testGetFileVersionDetailsWithMissingVersionId](#filetesttestgetfileversiondetailswithmissingversionid)||
+|[testGetFileVersions](#filetesttestgetfileversions)||
+|[testGetFileVersionsWithMissingFileId](#filetesttestgetfileversionswithmissingfileid)||
+|[testListFiles](#filetesttestlistfiles)||
+|[testListFilesWithInvalidOptions](#filetesttestlistfileswithinvalidoptions)||
+|[testListFilesWithOptions](#filetesttestlistfileswithoptions)||
+|[testMoveFile](#filetesttestmovefile)||
+|[testMoveFileInvalidParameter](#filetesttestmovefileinvalidparameter)||
+|[testMoveFileMissingDestinationPath](#filetesttestmovefilemissingdestinationpath)||
+|[testMoveFileMissingSourceFilePath](#filetesttestmovefilemissingsourcefilepath)||
+|[testRenameFile](#filetesttestrenamefile)||
+|[testRenameFileWithEmptyArrayParameter](#filetesttestrenamefilewithemptyarrayparameter)||
+|[testRenameFileWithInvalidRequest](#filetesttestrenamefilewithinvalidrequest)||
+|[testRenameFileWithMissingFilePath](#filetesttestrenamefilewithmissingfilepath)||
+|[testRenameFileWithMissingNewFileName](#filetesttestrenamefilewithmissingnewfilename)||
+|[testRenameFileWithNonArrayParameter](#filetesttestrenamefilewithnonarrayparameter)||
+|[testRestoreFileVersion](#filetesttestrestorefileversion)||
+|[testRestoreFileVersionWithEmptyArrayParameter](#filetesttestrestorefileversionwithemptyarrayparameter)||
+|[testRestoreFileVersionWithInvalidRequest](#filetesttestrestorefileversionwithinvalidrequest)||
+|[testRestoreFileVersionWithMissingFileId](#filetesttestrestorefileversionwithmissingfileid)||
+|[testRestoreFileVersionWithMissingVersionId](#filetesttestrestorefileversionwithmissingversionid)||
+|[testRestoreFileVersionWithNonArrayParameter](#filetesttestrestorefileversionwithnonarrayparameter)||
+|[testUpdateFileDetails](#filetesttestupdatefiledetails)||
+|[testUpdateFileDetailsWithInvalidUpdateData](#filetesttestupdatefiledetailswithinvalidupdatedata)||
+|[testUpdateFileDetailsWithMissingFileId](#filetesttestupdatefiledetailswithmissingfileid)||
 
 ## Inherited methods
 
@@ -369,12 +385,12 @@ exactly $count times.|
 
 
 
-### FileTest::testBulkAddTagsSuccessful
+### FileTest::testBulkAddTags
 
 **Description**
 
 ```php
- testBulkAddTagsSuccessful (void)
+ testBulkAddTags (void)
 ```
 
 
@@ -393,12 +409,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testBulkAddTagsWhenFileIdsAreEmpty
+### FileTest::testBulkAddTagsMissingFileIds
 
 **Description**
 
 ```php
- testBulkAddTagsWhenFileIdsAreEmpty (void)
+ testBulkAddTagsMissingFileIds (void)
 ```
 
 
@@ -417,12 +433,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testBulkAddTagsWhenTagsAreEmpty
+### FileTest::testBulkAddTagsMissingTags
 
 **Description**
 
 ```php
- testBulkAddTagsWhenTagsAreEmpty (void)
+ testBulkAddTagsMissingTags (void)
 ```
 
 
@@ -441,12 +457,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testBulkFileDeleteWhenMissingFileIdsParameter
+### FileTest::testBulkAddTagsNonArrayFileId
 
 **Description**
 
 ```php
- testBulkFileDeleteWhenMissingFileIdsParameter (void)
+ testBulkAddTagsNonArrayFileId (void)
 ```
 
 
@@ -465,12 +481,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testBulkFileDeleteWhenSuccessful
+### FileTest::testBulkAddTagsNonArrayTags
 
 **Description**
 
 ```php
- testBulkFileDeleteWhenSuccessful (void)
+ testBulkAddTagsNonArrayTags (void)
 ```
 
 
@@ -489,12 +505,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testBulkRemoveTagsSuccessful
+### FileTest::testBulkDeleteFiles
 
 **Description**
 
 ```php
- testBulkRemoveTagsSuccessful (void)
+ testBulkDeleteFiles (void)
 ```
 
 
@@ -513,12 +529,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testBulkRemoveTagsWhenFileIdsAreEmpty
+### FileTest::testBulkDeleteFilesInvalidRequest
 
 **Description**
 
 ```php
- testBulkRemoveTagsWhenFileIdsAreEmpty (void)
+ testBulkDeleteFilesInvalidRequest (void)
 ```
 
 
@@ -537,12 +553,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testBulkRemoveTagsWhenTagsAreEmpty
+### FileTest::testBulkDeleteFilesMissingFileIds
 
 **Description**
 
 ```php
- testBulkRemoveTagsWhenTagsAreEmpty (void)
+ testBulkDeleteFilesMissingFileIds (void)
 ```
 
 
@@ -561,12 +577,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testCopyFileSuccessful
+### FileTest::testBulkDeleteFilesNonArrayFileIds
 
 **Description**
 
 ```php
- testCopyFileSuccessful (void)
+ testBulkDeleteFilesNonArrayFileIds (void)
 ```
 
 
@@ -585,12 +601,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testCopyFileWhenDestinationIsEmpty
+### FileTest::testBulkRemoveAITags
 
 **Description**
 
 ```php
- testCopyFileWhenDestinationIsEmpty (void)
+ testBulkRemoveAITags (void)
 ```
 
 
@@ -609,12 +625,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testCopyFileWhenSourceIsEmpty
+### FileTest::testBulkRemoveAITagsMissingFileIds
 
 **Description**
 
 ```php
- testCopyFileWhenSourceIsEmpty (void)
+ testBulkRemoveAITagsMissingFileIds (void)
 ```
 
 
@@ -633,12 +649,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testDeleteFileWhenSuccessful
+### FileTest::testBulkRemoveAITagsMissingTags
 
 **Description**
 
 ```php
- testDeleteFileWhenSuccessful (void)
+ testBulkRemoveAITagsMissingTags (void)
 ```
 
 
@@ -657,12 +673,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testDeprecatedBulkFileDeleteByIdsWhenSuccessful
+### FileTest::testBulkRemoveAITagsNonArrayFileId
 
 **Description**
 
 ```php
- testDeprecatedBulkFileDeleteByIdsWhenSuccessful (void)
+ testBulkRemoveAITagsNonArrayFileId (void)
 ```
 
 
@@ -681,12 +697,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testDeprecatedGetFileDetailsWithValidFileId
+### FileTest::testBulkRemoveAITagsNonArrayTags
 
 **Description**
 
 ```php
- testDeprecatedGetFileDetailsWithValidFileId (void)
+ testBulkRemoveAITagsNonArrayTags (void)
 ```
 
 
@@ -705,12 +721,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testDeprecatedGetFileMetaDataDetails
+### FileTest::testBulkRemoveTags
 
 **Description**
 
 ```php
- testDeprecatedGetFileMetaDataDetails (void)
+ testBulkRemoveTags (void)
 ```
 
 
@@ -729,12 +745,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testDeprecatedPurgeCacheApi
+### FileTest::testBulkRemoveTagsMissingFileIds
 
 **Description**
 
 ```php
- testDeprecatedPurgeCacheApi (void)
+ testBulkRemoveTagsMissingFileIds (void)
 ```
 
 
@@ -753,12 +769,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testDeprecatedPurgeCacheApiStatusStatus
+### FileTest::testBulkRemoveTagsMissingTags
 
 **Description**
 
 ```php
- testDeprecatedPurgeCacheApiStatusStatus (void)
+ testBulkRemoveTagsMissingTags (void)
 ```
 
 
@@ -777,12 +793,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testDeprecatedPurgeFileCacheApi
+### FileTest::testBulkRemoveTagsNonArrayFileId
 
 **Description**
 
 ```php
- testDeprecatedPurgeFileCacheApi (void)
+ testBulkRemoveTagsNonArrayFileId (void)
 ```
 
 
@@ -801,12 +817,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testDeprecatedPurgeFileCacheApiStatusStatus
+### FileTest::testBulkRemoveTagsNonArrayTags
 
 **Description**
 
 ```php
- testDeprecatedPurgeFileCacheApiStatusStatus (void)
+ testBulkRemoveTagsNonArrayTags (void)
 ```
 
 
@@ -825,12 +841,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testDeprecatedUpdateFileDetailsWhenFileIDTagsAndCustomParameterIsPassed
+### FileTest::testCopyFile
 
 **Description**
 
 ```php
- testDeprecatedUpdateFileDetailsWhenFileIDTagsAndCustomParameterIsPassed (void)
+ testCopyFile (void)
 ```
 
 
@@ -849,12 +865,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testGetDetailsWithEmptyFileId
+### FileTest::testCopyFileInvalidParameter
 
 **Description**
 
 ```php
- testGetDetailsWithEmptyFileId (void)
+ testCopyFileInvalidParameter (void)
 ```
 
 
@@ -873,12 +889,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testGetFileDetailsWithValidFileId
+### FileTest::testCopyFileMissingDestinationPath
 
 **Description**
 
 ```php
- testGetFileDetailsWithValidFileId (void)
+ testCopyFileMissingDestinationPath (void)
 ```
 
 
@@ -897,12 +913,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testGetFileMetaDataDetails
+### FileTest::testCopyFileMissingSourceFilePath
 
 **Description**
 
 ```php
- testGetFileMetaDataDetails (void)
+ testCopyFileMissingSourceFilePath (void)
 ```
 
 
@@ -921,12 +937,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testGetFileMetaDataDetailsWithEmptyFileId
+### FileTest::testCopyFileNullIncludeVersions
 
 **Description**
 
 ```php
- testGetFileMetaDataDetailsWithEmptyFileId (void)
+ testCopyFileNullIncludeVersions (void)
 ```
 
 
@@ -945,12 +961,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testGetFileMetadataFromRemoteURLWhenSuccessful
+### FileTest::testDeleteFileVersion
 
 **Description**
 
 ```php
- testGetFileMetadataFromRemoteURLWhenSuccessful (void)
+ testDeleteFileVersion (void)
 ```
 
 
@@ -969,12 +985,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testGetFileMetadataFromRemoteURLWhenURLParamIsMissing
+### FileTest::testDeleteFileVersionWithMissingFileId
 
 **Description**
 
 ```php
- testGetFileMetadataFromRemoteURLWhenURLParamIsMissing (void)
+ testDeleteFileVersionWithMissingFileId (void)
 ```
 
 
@@ -993,12 +1009,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testListFilesWithEmptyValidParameters
+### FileTest::testDeleteFileVersionWithMissingVisionId
 
 **Description**
 
 ```php
- testListFilesWithEmptyValidParameters (void)
+ testDeleteFileVersionWithMissingVisionId (void)
 ```
 
 
@@ -1017,12 +1033,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testListFilesWithValidParameters
+### FileTest::testDeleteSingleFile
 
 **Description**
 
 ```php
- testListFilesWithValidParameters (void)
+ testDeleteSingleFile (void)
 ```
 
 
@@ -1041,12 +1057,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testMoveFileSuccessful
+### FileTest::testDeleteSingleFileMissingFileId
 
 **Description**
 
 ```php
- testMoveFileSuccessful (void)
+ testDeleteSingleFileMissingFileId (void)
 ```
 
 
@@ -1065,12 +1081,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testMoveFileWhenDestinationIsEmpty
+### FileTest::testGetFileDetails
 
 **Description**
 
 ```php
- testMoveFileWhenDestinationIsEmpty (void)
+ testGetFileDetails (void)
 ```
 
 
@@ -1089,12 +1105,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testMoveFileWhenSourceIsEmpty
+### FileTest::testGetFileDetailsWithMissingFileId
 
 **Description**
 
 ```php
- testMoveFileWhenSourceIsEmpty (void)
+ testGetFileDetailsWithMissingFileId (void)
 ```
 
 
@@ -1113,12 +1129,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testPurgeCache
+### FileTest::testGetFileMetadataUsingFileId
 
 **Description**
 
 ```php
- testPurgeCache (void)
+ testGetFileMetadataUsingFileId (void)
 ```
 
 
@@ -1137,12 +1153,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testPurgeFileCacheStatus
+### FileTest::testGetFileMetadataUsingFileIdWithMissingFileId
 
 **Description**
 
 ```php
- testPurgeFileCacheStatus (void)
+ testGetFileMetadataUsingFileIdWithMissingFileId (void)
 ```
 
 
@@ -1161,12 +1177,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testPurgeFileCacheStatusWithoutRequestId
+### FileTest::testGetFileMetadataUsingRemoteURL
 
 **Description**
 
 ```php
- testPurgeFileCacheStatusWithoutRequestId (void)
+ testGetFileMetadataUsingRemoteURL (void)
 ```
 
 
@@ -1185,12 +1201,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testPurgeFileCacheWithoutUrlPatrameter
+### FileTest::testGetFileMetadataUsingRemoteURLInvalidURL
 
 **Description**
 
 ```php
- testPurgeFileCacheWithoutUrlPatrameter (void)
+ testGetFileMetadataUsingRemoteURLInvalidURL (void)
 ```
 
 
@@ -1209,12 +1225,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testRenameFileEmptyFilePath
+### FileTest::testGetFileMetadataUsingRemoteURLMissingURL
 
 **Description**
 
 ```php
- testRenameFileEmptyFilePath (void)
+ testGetFileMetadataUsingRemoteURLMissingURL (void)
 ```
 
 
@@ -1233,12 +1249,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testRenameFileEmptyNewFileName
+### FileTest::testGetFileVersionDetails
 
 **Description**
 
 ```php
- testRenameFileEmptyNewFileName (void)
+ testGetFileVersionDetails (void)
 ```
 
 
@@ -1257,12 +1273,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testRenameFilePurgeCache
+### FileTest::testGetFileVersionDetailsWithMissingFileId
 
 **Description**
 
 ```php
- testRenameFilePurgeCache (void)
+ testGetFileVersionDetailsWithMissingFileId (void)
 ```
 
 
@@ -1281,12 +1297,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testRenameFilePurgeCacheFailed
+### FileTest::testGetFileVersionDetailsWithMissingVersionId
 
 **Description**
 
 ```php
- testRenameFilePurgeCacheFailed (void)
+ testGetFileVersionDetailsWithMissingVersionId (void)
 ```
 
 
@@ -1305,12 +1321,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testRenameFilePurgeCacheFalse
+### FileTest::testGetFileVersions
 
 **Description**
 
 ```php
- testRenameFilePurgeCacheFalse (void)
+ testGetFileVersions (void)
 ```
 
 
@@ -1329,12 +1345,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testRenameFileSuccess
+### FileTest::testGetFileVersionsWithMissingFileId
 
 **Description**
 
 ```php
- testRenameFileSuccess (void)
+ testGetFileVersionsWithMissingFileId (void)
 ```
 
 
@@ -1353,12 +1369,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testUpdateFileDetailsWhenFileIDParameterIsNotPassed
+### FileTest::testListFiles
 
 **Description**
 
 ```php
- testUpdateFileDetailsWhenFileIDParameterIsNotPassed (void)
+ testListFiles (void)
 ```
 
 
@@ -1377,12 +1393,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testUpdateFileDetailsWhenFileIDTagsAndCustomParameterIsPassed
+### FileTest::testListFilesWithInvalidOptions
 
 **Description**
 
 ```php
- testUpdateFileDetailsWhenFileIDTagsAndCustomParameterIsPassed (void)
+ testListFilesWithInvalidOptions (void)
 ```
 
 
@@ -1401,12 +1417,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testUpdateFileDetailsWhenUpdateCustomCoordinatesAreInvalid
+### FileTest::testListFilesWithOptions
 
 **Description**
 
 ```php
- testUpdateFileDetailsWhenUpdateCustomCoordinatesAreInvalid (void)
+ testListFilesWithOptions (void)
 ```
 
 
@@ -1425,12 +1441,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testUpdateFileDetailsWhenUpdateDataIsNotAnArray
+### FileTest::testMoveFile
 
 **Description**
 
 ```php
- testUpdateFileDetailsWhenUpdateDataIsNotAnArray (void)
+ testMoveFile (void)
 ```
 
 
@@ -1449,12 +1465,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testUpdateFileDetailsWhenUpdateDataTagIsInvalid
+### FileTest::testMoveFileInvalidParameter
 
 **Description**
 
 ```php
- testUpdateFileDetailsWhenUpdateDataTagIsInvalid (void)
+ testMoveFileInvalidParameter (void)
 ```
 
 
@@ -1473,12 +1489,396 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testWhileDeletingMissingFileIdParameter
+### FileTest::testMoveFileMissingDestinationPath
 
 **Description**
 
 ```php
- testWhileDeletingMissingFileIdParameter (void)
+ testMoveFileMissingDestinationPath (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testMoveFileMissingSourceFilePath
+
+**Description**
+
+```php
+ testMoveFileMissingSourceFilePath (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testRenameFile
+
+**Description**
+
+```php
+ testRenameFile (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testRenameFileWithEmptyArrayParameter
+
+**Description**
+
+```php
+ testRenameFileWithEmptyArrayParameter (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testRenameFileWithInvalidRequest
+
+**Description**
+
+```php
+ testRenameFileWithInvalidRequest (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testRenameFileWithMissingFilePath
+
+**Description**
+
+```php
+ testRenameFileWithMissingFilePath (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testRenameFileWithMissingNewFileName
+
+**Description**
+
+```php
+ testRenameFileWithMissingNewFileName (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testRenameFileWithNonArrayParameter
+
+**Description**
+
+```php
+ testRenameFileWithNonArrayParameter (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testRestoreFileVersion
+
+**Description**
+
+```php
+ testRestoreFileVersion (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testRestoreFileVersionWithEmptyArrayParameter
+
+**Description**
+
+```php
+ testRestoreFileVersionWithEmptyArrayParameter (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testRestoreFileVersionWithInvalidRequest
+
+**Description**
+
+```php
+ testRestoreFileVersionWithInvalidRequest (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testRestoreFileVersionWithMissingFileId
+
+**Description**
+
+```php
+ testRestoreFileVersionWithMissingFileId (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testRestoreFileVersionWithMissingVersionId
+
+**Description**
+
+```php
+ testRestoreFileVersionWithMissingVersionId (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testRestoreFileVersionWithNonArrayParameter
+
+**Description**
+
+```php
+ testRestoreFileVersionWithNonArrayParameter (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testUpdateFileDetails
+
+**Description**
+
+```php
+ testUpdateFileDetails (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testUpdateFileDetailsWithInvalidUpdateData
+
+**Description**
+
+```php
+ testUpdateFileDetailsWithInvalidUpdateData (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testUpdateFileDetailsWithMissingFileId
+
+**Description**
+
+```php
+ testUpdateFileDetailsWithMissingFileId (void)
 ```
 
 

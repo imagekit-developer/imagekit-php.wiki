@@ -14,12 +14,14 @@ PHPUnit\Framework\TestCase
 
 | Name | Description |
 |------|-------------|
-|[testDeprecatedFileUploadIfSuccessful](#uploadtesttestdeprecatedfileuploadifsuccessful)||
-|[testFileUploadIfMissingDataForUpload](#uploadtesttestfileuploadifmissingdataforupload)||
-|[testFileUploadIfMissingDataUpload](#uploadtesttestfileuploadifmissingdataupload)||
-|[testFileUploadIfMissingFileParameter](#uploadtesttestfileuploadifmissingfileparameter)||
+|[testFileUploadBareMinimumRequest](#uploadtesttestfileuploadbareminimumrequest)||
+|[testFileUploadIfInvalidUploadParams](#uploadtesttestfileuploadifinvaliduploadparams)||
+|[testFileUploadIfMissingFile](#uploadtesttestfileuploadifmissingfile)||
+|[testFileUploadIfMissingFileName](#uploadtesttestfileuploadifmissingfilename)||
 |[testFileUploadIfSuccessful](#uploadtesttestfileuploadifsuccessful)||
 |[testFileUploadIfSuccessfulWithAllParameters](#uploadtesttestfileuploadifsuccessfulwithallparameters)||
+|[testFileUploadMissingIsPrivateFileUseUniqueFileName](#uploadtesttestfileuploadmissingisprivatefileuseuniquefilename)||
+|[testFileUploadMissingUseUniqueFileName](#uploadtesttestfileuploadmissinguseuniquefilename)||
 
 ## Inherited methods
 
@@ -328,12 +330,12 @@ exactly $count times.|
 
 
 
-### UploadTest::testDeprecatedFileUploadIfSuccessful
+### UploadTest::testFileUploadBareMinimumRequest
 
 **Description**
 
 ```php
- testDeprecatedFileUploadIfSuccessful (void)
+ testFileUploadBareMinimumRequest (void)
 ```
 
 
@@ -352,12 +354,12 @@ exactly $count times.|
 <hr />
 
 
-### UploadTest::testFileUploadIfMissingDataForUpload
+### UploadTest::testFileUploadIfInvalidUploadParams
 
 **Description**
 
 ```php
- testFileUploadIfMissingDataForUpload (void)
+ testFileUploadIfInvalidUploadParams (void)
 ```
 
 
@@ -376,12 +378,12 @@ exactly $count times.|
 <hr />
 
 
-### UploadTest::testFileUploadIfMissingDataUpload
+### UploadTest::testFileUploadIfMissingFile
 
 **Description**
 
 ```php
- testFileUploadIfMissingDataUpload (void)
+ testFileUploadIfMissingFile (void)
 ```
 
 
@@ -400,12 +402,12 @@ exactly $count times.|
 <hr />
 
 
-### UploadTest::testFileUploadIfMissingFileParameter
+### UploadTest::testFileUploadIfMissingFileName
 
 **Description**
 
 ```php
- testFileUploadIfMissingFileParameter (void)
+ testFileUploadIfMissingFileName (void)
 ```
 
 
@@ -454,6 +456,54 @@ exactly $count times.|
 
 ```php
  testFileUploadIfSuccessfulWithAllParameters (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### UploadTest::testFileUploadMissingIsPrivateFileUseUniqueFileName
+
+**Description**
+
+```php
+ testFileUploadMissingIsPrivateFileUseUniqueFileName (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### UploadTest::testFileUploadMissingUseUniqueFileName
+
+**Description**
+
+```php
+ testFileUploadMissingUseUniqueFileName (void)
 ```
 
 

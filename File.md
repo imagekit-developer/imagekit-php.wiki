@@ -13,13 +13,18 @@
 |------|-------------|
 |[bulkAddTags](#filebulkaddtags)|Bulk Add Tags|
 |[bulkDeleteByFileIds](#filebulkdeletebyfileids)|Delete Bulk Files by File ID API|
+|[bulkRemoveAITags](#filebulkremoveaitags)|Bulk Remove AI Tags|
 |[bulkRemoveTags](#filebulkremovetags)|Bulk Remove Tags|
 |[copy](#filecopy)|Copy File API|
 |[delete](#filedelete)|Delete File API|
+|[deleteVersion](#filedeleteversion)|Delete File Version API|
 |[getDetails](#filegetdetails)|Get Details Of file|
+|[getFileVersions](#filegetfileversions)|Get All Versions Of file|
+|[getVersionDetails](#filegetversiondetails)|Get Version Details Of file|
 |[listFile](#filelistfile)|List File API|
 |[move](#filemove)|Move File API|
 |[rename](#filerename)|Rename File API|
+|[restoreVersion](#filerestoreversion)|Restore File Version API|
 |[updateDetails](#fileupdatedetails)|Update File Details|
 
 
@@ -80,6 +85,34 @@ Delete Bulk Files by File ID API
 <hr />
 
 
+### File::bulkRemoveAITags
+
+**Description**
+
+```php
+public static bulkRemoveAITags (array $fileIds, array $AITags, \GuzzleHttpWrapper $resource)
+```
+
+Bulk Remove AI Tags
+
+
+
+**Parameters**
+
+* `(array) $fileIds`
+* `(array) $AITags`
+* `(\GuzzleHttpWrapper) $resource`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
 ### File::bulkRemoveTags
 
 **Description**
@@ -113,7 +146,7 @@ Bulk Remove Tags
 **Description**
 
 ```php
-public static copy ( $sourceFilePath,  $destinationPath, \GuzzleHttpWrapper $resource)
+public static copy ( $sourceFilePath,  $destinationPath,  $includeVersions, \GuzzleHttpWrapper $resource)
 ```
 
 Copy File API
@@ -124,6 +157,7 @@ Copy File API
 
 * `() $sourceFilePath`
 * `() $destinationPath`
+* `() $includeVersions`
 * `(\GuzzleHttpWrapper) $resource`
 
 **Return Values**
@@ -163,6 +197,34 @@ Delete File API
 <hr />
 
 
+### File::deleteVersion
+
+**Description**
+
+```php
+public static deleteVersion ( $fileId,  $versionId, \GuzzleHttpWrapper $resource)
+```
+
+Delete File Version API
+
+
+
+**Parameters**
+
+* `() $fileId`
+* `() $versionId`
+* `(\GuzzleHttpWrapper) $resource`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
 ### File::getDetails
 
 **Description**
@@ -178,6 +240,61 @@ Get Details Of file
 **Parameters**
 
 * `(string) $fileId`
+* `(\GuzzleHttpWrapper) $resource`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
+### File::getFileVersions
+
+**Description**
+
+```php
+public static getFileVersions (string $fileId, \GuzzleHttpWrapper $resource)
+```
+
+Get All Versions Of file
+
+
+
+**Parameters**
+
+* `(string) $fileId`
+* `(\GuzzleHttpWrapper) $resource`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
+### File::getVersionDetails
+
+**Description**
+
+```php
+public static getVersionDetails (string $fileId, string $versionId, \GuzzleHttpWrapper $resource)
+```
+
+Get Version Details Of file
+
+
+
+**Parameters**
+
+* `(string) $fileId`
+* `(string) $versionId`
 * `(\GuzzleHttpWrapper) $resource`
 
 **Return Values**
@@ -262,6 +379,32 @@ Rename File API
 * `() $filePath`
 * `() $newFileName`
 * `() $purgeCache`
+* `(\GuzzleHttpWrapper) $resource`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
+### File::restoreVersion
+
+**Description**
+
+```php
+public static restoreVersion (\GuzzleHttpWrapper $resource)
+```
+
+Restore File Version API
+
+
+
+**Parameters**
+
 * `(\GuzzleHttpWrapper) $resource`
 
 **Return Values**

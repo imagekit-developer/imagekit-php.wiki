@@ -14,17 +14,27 @@ PHPUnit\Framework\TestCase
 
 | Name | Description |
 |------|-------------|
-|[testCopy](#foldertesttestcopy)||
-|[testCopyEmptyDestinationPath](#foldertesttestcopyemptydestinationpath)||
-|[testCopyEmptySource](#foldertesttestcopyemptysource)||
-|[testCreate](#foldertesttestcreate)||
-|[testCreateInvalidFolderName](#foldertesttestcreateinvalidfoldername)||
-|[testCreateInvalidParentFolderPath](#foldertesttestcreateinvalidparentfolderpath)||
-|[testDelete](#foldertesttestdelete)||
-|[testDeleteEmptyFolderPath](#foldertesttestdeleteemptyfolderpath)||
-|[testMove](#foldertesttestmove)||
-|[testMoveEmptyDestinationPath](#foldertesttestmoveemptydestinationpath)||
-|[testMoveEmptySource](#foldertesttestmoveemptysource)||
+|[testCopyFolder](#foldertesttestcopyfolder)||
+|[testCopyFolderEmptyArray](#foldertesttestcopyfolderemptyarray)||
+|[testCopyFolderInvalidRequest](#foldertesttestcopyfolderinvalidrequest)||
+|[testCopyFolderNonArray](#foldertesttestcopyfoldernonarray)||
+|[testCopyFolderWithMissingDestinationPath](#foldertesttestcopyfolderwithmissingdestinationpath)||
+|[testCopyFolderWithMissingSourceFolderPath](#foldertesttestcopyfolderwithmissingsourcefolderpath)||
+|[testCopyFolderWithNullIncludeVersions](#foldertesttestcopyfolderwithnullincludeversions)||
+|[testCreateFolder](#foldertesttestcreatefolder)||
+|[testCreateFolderInvalidRequest](#foldertesttestcreatefolderinvalidrequest)||
+|[testCreateFolderWithEmptyArrayParameter](#foldertesttestcreatefolderwithemptyarrayparameter)||
+|[testCreateFolderWithMissingFolderName](#foldertesttestcreatefolderwithmissingfoldername)||
+|[testCreateFolderWithMissingParentFolderPath](#foldertesttestcreatefolderwithmissingparentfolderpath)||
+|[testCreateFolderWithNonArrayParameter](#foldertesttestcreatefolderwithnonarrayparameter)||
+|[testDeleteFolder](#foldertesttestdeletefolder)||
+|[testDeleteFolderMissingFolderPath](#foldertesttestdeletefoldermissingfolderpath)||
+|[testMoveFolder](#foldertesttestmovefolder)||
+|[testMoveFolderEmptyArray](#foldertesttestmovefolderemptyarray)||
+|[testMoveFolderInvalidRequest](#foldertesttestmovefolderinvalidrequest)||
+|[testMoveFolderNonArray](#foldertesttestmovefoldernonarray)||
+|[testMoveFolderWithMissingDestinationPath](#foldertesttestmovefolderwithmissingdestinationpath)||
+|[testMoveFolderWithMissingSourceFolderPath](#foldertesttestmovefolderwithmissingsourcefolderpath)||
 
 ## Inherited methods
 
@@ -333,12 +343,12 @@ exactly $count times.|
 
 
 
-### FolderTest::testCopy
+### FolderTest::testCopyFolder
 
 **Description**
 
 ```php
- testCopy (void)
+ testCopyFolder (void)
 ```
 
 
@@ -357,12 +367,12 @@ exactly $count times.|
 <hr />
 
 
-### FolderTest::testCopyEmptyDestinationPath
+### FolderTest::testCopyFolderEmptyArray
 
 **Description**
 
 ```php
- testCopyEmptyDestinationPath (void)
+ testCopyFolderEmptyArray (void)
 ```
 
 
@@ -381,12 +391,12 @@ exactly $count times.|
 <hr />
 
 
-### FolderTest::testCopyEmptySource
+### FolderTest::testCopyFolderInvalidRequest
 
 **Description**
 
 ```php
- testCopyEmptySource (void)
+ testCopyFolderInvalidRequest (void)
 ```
 
 
@@ -405,12 +415,12 @@ exactly $count times.|
 <hr />
 
 
-### FolderTest::testCreate
+### FolderTest::testCopyFolderNonArray
 
 **Description**
 
 ```php
- testCreate (void)
+ testCopyFolderNonArray (void)
 ```
 
 
@@ -429,12 +439,12 @@ exactly $count times.|
 <hr />
 
 
-### FolderTest::testCreateInvalidFolderName
+### FolderTest::testCopyFolderWithMissingDestinationPath
 
 **Description**
 
 ```php
- testCreateInvalidFolderName (void)
+ testCopyFolderWithMissingDestinationPath (void)
 ```
 
 
@@ -453,12 +463,12 @@ exactly $count times.|
 <hr />
 
 
-### FolderTest::testCreateInvalidParentFolderPath
+### FolderTest::testCopyFolderWithMissingSourceFolderPath
 
 **Description**
 
 ```php
- testCreateInvalidParentFolderPath (void)
+ testCopyFolderWithMissingSourceFolderPath (void)
 ```
 
 
@@ -477,12 +487,12 @@ exactly $count times.|
 <hr />
 
 
-### FolderTest::testDelete
+### FolderTest::testCopyFolderWithNullIncludeVersions
 
 **Description**
 
 ```php
- testDelete (void)
+ testCopyFolderWithNullIncludeVersions (void)
 ```
 
 
@@ -501,12 +511,12 @@ exactly $count times.|
 <hr />
 
 
-### FolderTest::testDeleteEmptyFolderPath
+### FolderTest::testCreateFolder
 
 **Description**
 
 ```php
- testDeleteEmptyFolderPath (void)
+ testCreateFolder (void)
 ```
 
 
@@ -525,12 +535,12 @@ exactly $count times.|
 <hr />
 
 
-### FolderTest::testMove
+### FolderTest::testCreateFolderInvalidRequest
 
 **Description**
 
 ```php
- testMove (void)
+ testCreateFolderInvalidRequest (void)
 ```
 
 
@@ -549,12 +559,12 @@ exactly $count times.|
 <hr />
 
 
-### FolderTest::testMoveEmptyDestinationPath
+### FolderTest::testCreateFolderWithEmptyArrayParameter
 
 **Description**
 
 ```php
- testMoveEmptyDestinationPath (void)
+ testCreateFolderWithEmptyArrayParameter (void)
 ```
 
 
@@ -573,12 +583,252 @@ exactly $count times.|
 <hr />
 
 
-### FolderTest::testMoveEmptySource
+### FolderTest::testCreateFolderWithMissingFolderName
 
 **Description**
 
 ```php
- testMoveEmptySource (void)
+ testCreateFolderWithMissingFolderName (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FolderTest::testCreateFolderWithMissingParentFolderPath
+
+**Description**
+
+```php
+ testCreateFolderWithMissingParentFolderPath (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FolderTest::testCreateFolderWithNonArrayParameter
+
+**Description**
+
+```php
+ testCreateFolderWithNonArrayParameter (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FolderTest::testDeleteFolder
+
+**Description**
+
+```php
+ testDeleteFolder (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FolderTest::testDeleteFolderMissingFolderPath
+
+**Description**
+
+```php
+ testDeleteFolderMissingFolderPath (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FolderTest::testMoveFolder
+
+**Description**
+
+```php
+ testMoveFolder (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FolderTest::testMoveFolderEmptyArray
+
+**Description**
+
+```php
+ testMoveFolderEmptyArray (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FolderTest::testMoveFolderInvalidRequest
+
+**Description**
+
+```php
+ testMoveFolderInvalidRequest (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FolderTest::testMoveFolderNonArray
+
+**Description**
+
+```php
+ testMoveFolderNonArray (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FolderTest::testMoveFolderWithMissingDestinationPath
+
+**Description**
+
+```php
+ testMoveFolderWithMissingDestinationPath (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FolderTest::testMoveFolderWithMissingSourceFolderPath
+
+**Description**
+
+```php
+ testMoveFolderWithMissingSourceFolderPath (void)
 ```
 
 

@@ -26,7 +26,6 @@ PHPUnit\Framework\TestCase
 |[testUrlChainedTransformationUndocumentedTransformation](#urltesttesturlchainedtransformationundocumentedtransformation)||
 |[testUrlESharpen](#urltesttesturlesharpen)||
 |[testUrlGenerationCustomDomain](#urltesttesturlgenerationcustomdomain)||
-|[testUrlGenerationIfGeneratedUrlContainsSDKVersion](#urltesttesturlgenerationifgeneratedurlcontainssdkversion)||
 |[testUrlGenerationIfInitializationUrlEndpointIsOverriddenByNewUrlEndpoint](#urltesttesturlgenerationifinitializationurlendpointisoverriddenbynewurlendpoint)||
 |[testUrlGenerationIfNewTransformationParameterIsPassedWillBePresentInGeneratedUrl](#urltesttesturlgenerationifnewtransformationparameterispassedwillbepresentingeneratedurl)||
 |[testUrlGenerationIfPathAndSrcEmpty](#urltesttesturlgenerationifpathandsrcempty)||
@@ -35,13 +34,13 @@ PHPUnit\Framework\TestCase
 |[testUrlGenerationIfTransformationPositionIsPath](#urltesttesturlgenerationiftransformationpositionispath)||
 |[testUrlGenerationIfTransformationPositionIsQuery](#urltesttesturlgenerationiftransformationpositionisquery)||
 |[testUrlGenerationIfTransformationPositionIsQueryAndTransformationArePresentInUrlAsQueryParams](#urltesttesturlgenerationiftransformationpositionisqueryandtransformationarepresentinurlasqueryparams)||
+|[testUrlGenerationIfUrlEmptyEmpty](#urltesttesturlgenerationifurlemptyempty)||
 |[testUrlGenerationUsingFullImageUrlWhenPassedSrc](#urltesttesturlgenerationusingfullimageurlwhenpassedsrc)||
 |[testUrlGenerationUsingFullImageUrlWhenPassedSrcWithQueryParameters](#urltesttesturlgenerationusingfullimageurlwhenpassedsrcwithqueryparameters)||
 |[testUrlGenerationUsingFullImageUrlWhenPassedSrcWithQueryParametersAndTransforamtionPositionIsPath](#urltesttesturlgenerationusingfullimageurlwhenpassedsrcwithqueryparametersandtransforamtionpositionispath)||
 |[testUrlGenerationWithChainedTransformationIfTransformationPositionIsPath](#urltesttesturlgenerationwithchainedtransformationiftransformationpositionispath)||
 |[testUrlGenerationWithChainedTransformationIfTransformationPositionIsQuery](#urltesttesturlgenerationwithchainedtransformationiftransformationpositionisquery)||
 |[testUrlGenerationWithCustomExpiredSeconds](#urltesttesturlgenerationwithcustomexpiredseconds)||
-|[testUrlGenerationWithDefaultExpiredSeconds](#urltesttesturlgenerationwithdefaultexpiredseconds)||
 |[testUrlGenerationWithQueryParametersIfTransformationPositionIsPath](#urltesttesturlgenerationwithqueryparametersiftransformationpositionispath)||
 |[testUrlGenerationWithQueryParametersIfTransformationPositionIsQuery](#urltesttesturlgenerationwithqueryparametersiftransformationpositionisquery)||
 |[testUrlNoPathNoSrc](#urltesttesturlnopathnosrc)||
@@ -661,30 +660,6 @@ exactly $count times.|
 <hr />
 
 
-### UrlTest::testUrlGenerationIfGeneratedUrlContainsSDKVersion
-
-**Description**
-
-```php
- testUrlGenerationIfGeneratedUrlContainsSDKVersion (void)
-```
-
-
-
-
-
-**Parameters**
-
-`This function has no parameters.`
-
-**Return Values**
-
-`void`
-
-
-<hr />
-
-
 ### UrlTest::testUrlGenerationIfInitializationUrlEndpointIsOverriddenByNewUrlEndpoint
 
 **Description**
@@ -877,6 +852,30 @@ exactly $count times.|
 <hr />
 
 
+### UrlTest::testUrlGenerationIfUrlEmptyEmpty
+
+**Description**
+
+```php
+ testUrlGenerationIfUrlEmptyEmpty (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
 ### UrlTest::testUrlGenerationUsingFullImageUrlWhenPassedSrc
 
 **Description**
@@ -1003,30 +1002,6 @@ exactly $count times.|
 
 ```php
  testUrlGenerationWithCustomExpiredSeconds (void)
-```
-
-
-
-
-
-**Parameters**
-
-`This function has no parameters.`
-
-**Return Values**
-
-`void`
-
-
-<hr />
-
-
-### UrlTest::testUrlGenerationWithDefaultExpiredSeconds
-
-**Description**
-
-```php
- testUrlGenerationWithDefaultExpiredSeconds (void)
 ```
 
 

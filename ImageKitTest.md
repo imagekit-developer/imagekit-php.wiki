@@ -14,9 +14,9 @@ PHPUnit\Framework\TestCase
 
 | Name | Description |
 |------|-------------|
-|[testBulkJobStatusInValidJobId](#imagekittesttestbulkjobstatusinvalidjobid)||
-|[testBulkJobStatusSuccess](#imagekittesttestbulkjobstatussuccess)||
 |[testGetAuthenticationParametersWithToken](#imagekittesttestgetauthenticationparameterswithtoken)|Generate Authentication Parameters With Token|
+|[testGetBulkJobStatus](#imagekittesttestgetbulkjobstatus)||
+|[testGetBulkJobStatusMissingJobId](#imagekittesttestgetbulkjobstatusmissingjobid)||
 |[testPHashDistance](#imagekittesttestphashdistance)|Test Phash Distance|
 |[testPHashDistanceEmptyPhash1](#imagekittesttestphashdistanceemptyphash1)|Test Phash Distance|
 |[testPHashDistanceEmptyPhash2](#imagekittesttestphashdistanceemptyphash2)|Test Phash Distance|
@@ -340,54 +340,6 @@ exactly $count times.|
 
 
 
-### ImageKitTest::testBulkJobStatusInValidJobId
-
-**Description**
-
-```php
- testBulkJobStatusInValidJobId (void)
-```
-
-
-
-
-
-**Parameters**
-
-`This function has no parameters.`
-
-**Return Values**
-
-`void`
-
-
-<hr />
-
-
-### ImageKitTest::testBulkJobStatusSuccess
-
-**Description**
-
-```php
- testBulkJobStatusSuccess (void)
-```
-
-
-
-
-
-**Parameters**
-
-`This function has no parameters.`
-
-**Return Values**
-
-`void`
-
-
-<hr />
-
-
 ### ImageKitTest::testGetAuthenticationParametersWithToken
 
 **Description**
@@ -397,6 +349,54 @@ public testGetAuthenticationParametersWithToken (void)
 ```
 
 Generate Authentication Parameters With Token
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### ImageKitTest::testGetBulkJobStatus
+
+**Description**
+
+```php
+ testGetBulkJobStatus (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### ImageKitTest::testGetBulkJobStatusMissingJobId
+
+**Description**
+
+```php
+ testGetBulkJobStatusMissingJobId (void)
+```
+
+
 
 
 

@@ -16,37 +16,51 @@ Imagekit Class
 array of tags that have to be added to those files.|
 |[bulkDeleteFiles](#imagekitbulkdeletefiles)|Delete multiple files. The method accepts an array of file IDs of the files that have to be deleted.|
 |[bulkFileDeleteByIds](#imagekitbulkfiledeletebyids)|Delete multiple files. The method accepts an array of file IDs of the files that have to be deleted.|
+|[bulkRemoveAITags](#imagekitbulkremoveaitags)|Remove AI tags from multiple files in a single request. The method accepts an array of fileIDs of the files and an array of tags that have to be removed to those files.|
 |[bulkRemoveTags](#imagekitbulkremovetags)|Remove tags to multiple files in a single request. The method accepts an array of fileIDs of the files and an
 array of tags that have to be removed to those files.|
-|[copyFile](#imagekitcopyfile)|This will copy a file from one location to another. This method accepts the source file's path and destination
+|[copy](#imagekitcopy)|This will copy a file from one location to another. This method accepts an array of source file's path, destination path and boolean to include versions or not
 folder path.|
-|[copyFolder](#imagekitcopyfolder)|This will copy a folder from one location to another. This method accepts the source folder's path
-and destination folder path.|
-|[createFolder](#imagekitcreatefolder)|This will create a new folder. This method accepts folder name and parent folder path.|
+|[copyFile](#imagekitcopyfile)|This will copy a file from one location to another. This method accepts an array of source file's path, destination path and boolean to include versions or not
+folder path.|
+|[copyFolder](#imagekitcopyfolder)|This will copy a folder from one location to another. This method accepts an array of source folder's path, destination path and boolean to include versions or not.|
+|[createCustomMetadataField](#imagekitcreatecustommetadatafield)|Create custom metadata field using this API.|
+|[createFolder](#imagekitcreatefolder)|This will create a new folder. This method accepts folder name and parent folder path in an array.|
+|[deleteCustomMetadataField](#imagekitdeletecustommetadatafield)|Delete custom metadata field using this API.|
 |[deleteFile](#imagekitdeletefile)|You can programmatically delete uploaded files in media library using delete file API.|
+|[deleteFileVersion](#imagekitdeletefileversion)|You can programmatically delete uploaded file version in media library using delete file version API.|
 |[deleteFolder](#imagekitdeletefolder)|This will delete the specified folder and all nested files & folders.|
 |[getAuthenticationParameters](#imagekitgetauthenticationparameters)||
 |[getBulkJobStatus](#imagekitgetbulkjobstatus)|This endpoint allows you to get the status of a bulk operation e.g. copy or move folder API.|
+|[getCustomMetadataFields](#imagekitgetcustommetadatafields)|Get custom metadata field using this API.|
 |[getDetails](#imagekitgetdetails)|Get the file details such as tags, customCoordinates, and isPrivate properties using get file detail API.|
 |[getFileDetails](#imagekitgetfiledetails)|Get the file details such as tags, customCoordinates, and isPrivate properties using get file detail API.|
 |[getFileMetaData](#imagekitgetfilemetadata)|Get image exif, pHash and other metadata for uploaded files in ImageKit.io media library using this API.|
 |[getFileMetadataFromRemoteURL](#imagekitgetfilemetadatafromremoteurl)|Get image exif, pHash and other metadata for uploaded files in ImageKit.io powered remote URL using this API.|
+|[getFileVersionDetails](#imagekitgetfileversiondetails)|Get the file version details such as tags, customCoordinates, and isPrivate properties using get file version details API.|
+|[getFileVersions](#imagekitgetfileversions)|Get all the versions of a file using get file versions API.|
 |[getMetaData](#imagekitgetmetadata)|Get image exif, pHash and other metadata for uploaded files in ImageKit.io media library using this API.|
 |[getPurgeCacheStatus](#imagekitgetpurgecachestatus)|Get the status of submitted purge request.|
 |[listFiles](#imagekitlistfiles)|This API can list all the uploaded files in your ImageKit.io media library.|
-|[moveFile](#imagekitmovefile)|This will move a file from one location to another. This method accepts the source file's path and destination
+|[move](#imagekitmove)|This will move a file from one location to another. This method accepts an array containing source file's path and destination path
+folder path.|
+|[moveFile](#imagekitmovefile)|This will move a file from one location to another. This method accepts an array containing source file's path and destination path
 folder path.|
 |[moveFolder](#imagekitmovefolder)|This will move a folder from one location to another. This method accepts the source folder's path
-and destination folder path.|
+and destination folder path in an array.|
 |[pHashDistance](#imagekitphashdistance)|Using pHash to find similar or duplicate images
 The hamming distance between two pHash values determines how similar or different the images are.|
 |[purgeCache](#imagekitpurgecache)|This will purge CDN and ImageKit.io internal cache.|
 |[purgeCacheApi](#imagekitpurgecacheapi)|This will purge CDN and ImageKit.io internal cache.|
-|[purgeCacheApiStatus](#imagekitpurgecacheapistatus)|Get the status of submitted purge request.|
+|[purgeCacheStatus](#imagekitpurgecachestatus)|Get the status of submitted purge request.|
 |[purgeFileCacheApi](#imagekitpurgefilecacheapi)|This will purge CDN and ImageKit.io internal cache.|
 |[purgeFileCacheApiStatus](#imagekitpurgefilecacheapistatus)|Get the status of submitted purge request.|
+|[rename](#imagekitrename)|This will rename a file. This method accepts the source file's path, new file name and an optional parameter
+boolean to purge cache|
 |[renameFile](#imagekitrenamefile)|This will rename a file. This method accepts the source file's path, new file name and an optional parameter
 boolean to purge cache|
+|[restoreFileVersion](#imagekitrestorefileversion)|This will Restore file version to a different version of a file. This method accepts the fileId and versionId|
+|[updateCustomMetadataField](#imagekitupdatecustommetadatafield)|Update custom metadata field using this API.|
 |[updateDetails](#imagekitupdatedetails)|Update file details such as tags and customCoordinates attribute using update file detail API.|
 |[updateFileDetails](#imagekitupdatefiledetails)|Update file details such as tags and customCoordinates attribute using update file detail API.|
 |[upload](#imagekitupload)|You can upload files to ImageKit.io media library from your server-side using private API key authentication.|
@@ -173,6 +187,33 @@ Delete multiple files. The method accepts an array of file IDs of the files that
 <hr />
 
 
+### ImageKit::bulkRemoveAITags
+
+**Description**
+
+```php
+public bulkRemoveAITags (array<int,string> $fileIds, array<int,string> $AITags)
+```
+
+Remove AI tags from multiple files in a single request. The method accepts an array of fileIDs of the files and an array of tags that have to be removed to those files.
+
+
+
+**Parameters**
+
+* `(array<int,string>) $fileIds`
+* `(array<int,string>) $AITags`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
 ### ImageKit::bulkRemoveTags
 
 **Description**
@@ -201,15 +242,42 @@ array of tags that have to be removed to those files.
 <hr />
 
 
+### ImageKit::copy
+
+**Description**
+
+```php
+public copy ( $parameter['sourceFilePath','destinationPath','includeVersions'])
+```
+
+This will copy a file from one location to another. This method accepts an array of source file's path, destination path and boolean to include versions or not
+folder path.
+
+
+
+**Parameters**
+
+* `() $parameter['sourceFilePath','destinationPath','includeVersions']`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
 ### ImageKit::copyFile
 
 **Description**
 
 ```php
-public copyFile ( $sourceFilePath,  $destinationPath)
+public copyFile ( $sourceFilePath,  $destinationPath,  $includeVersions)
 ```
 
-This will copy a file from one location to another. This method accepts the source file's path and destination
+This will copy a file from one location to another. This method accepts an array of source file's path, destination path and boolean to include versions or not
 folder path.
 
 
@@ -218,6 +286,7 @@ folder path.
 
 * `() $sourceFilePath`
 * `() $destinationPath`
+* `() $includeVersions`
 
 **Return Values**
 
@@ -234,18 +303,42 @@ folder path.
 **Description**
 
 ```php
-public copyFolder ( $sourceFolderPath,  $destinationPath)
+public copyFolder ( $parameter[$sourceFolderPath, $destinationPath, includeVersions])
 ```
 
-This will copy a folder from one location to another. This method accepts the source folder's path
-and destination folder path.
+This will copy a folder from one location to another. This method accepts an array of source folder's path, destination path and boolean to include versions or not.
 
 
 
 **Parameters**
 
-* `() $sourceFolderPath`
-* `() $destinationPath`
+* `() $parameter[$sourceFolderPath, $destinationPath, includeVersions]`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
+### ImageKit::createCustomMetadataField
+
+**Description**
+
+```php
+public createCustomMetadataField ( $parameter[$name,$label,$schema])
+```
+
+Create custom metadata field using this API.
+
+
+
+**Parameters**
+
+* `() $parameter[$name,$label,$schema]`
 
 **Return Values**
 
@@ -262,17 +355,42 @@ and destination folder path.
 **Description**
 
 ```php
-public createFolder ( $folderName,  $parentFolderPath)
+public createFolder ( $parameter[$folderName, $parentFolderPath])
 ```
 
-This will create a new folder. This method accepts folder name and parent folder path.
+This will create a new folder. This method accepts folder name and parent folder path in an array.
 
 
 
 **Parameters**
 
-* `() $folderName`
-* `() $parentFolderPath`
+* `() $parameter[$folderName, $parentFolderPath]`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
+### ImageKit::deleteCustomMetadataField
+
+**Description**
+
+```php
+public deleteCustomMetadataField ( $id)
+```
+
+Delete custom metadata field using this API.
+
+
+
+**Parameters**
+
+* `() $id`
 
 **Return Values**
 
@@ -299,6 +417,33 @@ You can programmatically delete uploaded files in media library using delete fil
 **Parameters**
 
 * `() $fileId`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
+### ImageKit::deleteFileVersion
+
+**Description**
+
+```php
+public deleteFileVersion ( $fileId,  $versionId)
+```
+
+You can programmatically delete uploaded file version in media library using delete file version API.
+
+
+
+**Parameters**
+
+* `() $fileId`
+* `() $versionId`
 
 **Return Values**
 
@@ -375,6 +520,32 @@ This endpoint allows you to get the status of a bulk operation e.g. copy or move
 **Parameters**
 
 * `() $jobId`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
+### ImageKit::getCustomMetadataFields
+
+**Description**
+
+```php
+public getCustomMetadataFields ( $includeDeleted)
+```
+
+Get custom metadata field using this API.
+
+
+
+**Parameters**
+
+* `() $includeDeleted`
 
 **Return Values**
 
@@ -491,6 +662,59 @@ Get image exif, pHash and other metadata for uploaded files in ImageKit.io power
 <hr />
 
 
+### ImageKit::getFileVersionDetails
+
+**Description**
+
+```php
+public getFileVersionDetails (string $fileId, string $versionId)
+```
+
+Get the file version details such as tags, customCoordinates, and isPrivate properties using get file version details API.
+
+
+
+**Parameters**
+
+* `(string) $fileId`
+* `(string) $versionId`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
+### ImageKit::getFileVersions
+
+**Description**
+
+```php
+public getFileVersions (string $fileId)
+```
+
+Get all the versions of a file using get file versions API.
+
+
+
+**Parameters**
+
+* `(string) $fileId`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
 ### ImageKit::getMetaData
 
 **Description**
@@ -570,15 +794,42 @@ For searching and filtering, you can use query parameters as described below.
 <hr />
 
 
+### ImageKit::move
+
+**Description**
+
+```php
+public move ( $parameter['sourceFilePath','destinationPath'])
+```
+
+This will move a file from one location to another. This method accepts an array containing source file's path and destination path
+folder path.
+
+
+
+**Parameters**
+
+* `() $parameter['sourceFilePath','destinationPath']`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
 ### ImageKit::moveFile
 
 **Description**
 
 ```php
-public moveFile ( $sourceFilePath,  $destinationPath)
+public moveFile ( $sourceFilePath,  $destinationPath,  $includeVersions)
 ```
 
-This will move a file from one location to another. This method accepts the source file's path and destination
+This will move a file from one location to another. This method accepts an array containing source file's path and destination path
 folder path.
 
 
@@ -587,6 +838,7 @@ folder path.
 
 * `() $sourceFilePath`
 * `() $destinationPath`
+* `() $includeVersions`
 
 **Return Values**
 
@@ -603,18 +855,17 @@ folder path.
 **Description**
 
 ```php
-public moveFolder ( $sourceFolderPath,  $destinationPath)
+public moveFolder ( $parameter[$sourceFolderPath, $destinationPath])
 ```
 
 This will move a folder from one location to another. This method accepts the source folder's path
-and destination folder path.
+and destination folder path in an array.
 
 
 
 **Parameters**
 
-* `() $sourceFolderPath`
-* `() $destinationPath`
+* `() $parameter[$sourceFolderPath, $destinationPath]`
 
 **Return Values**
 
@@ -708,12 +959,12 @@ This will purge CDN and ImageKit.io internal cache.
 <hr />
 
 
-### ImageKit::purgeCacheApiStatus
+### ImageKit::purgeCacheStatus
 
 **Description**
 
 ```php
-public purgeCacheApiStatus ( $requestId)
+public purgeCacheStatus ( $requestId)
 ```
 
 Get the status of submitted purge request.
@@ -786,6 +1037,34 @@ Get the status of submitted purge request.
 <hr />
 
 
+### ImageKit::rename
+
+**Description**
+
+```php
+public rename ( $parameter[$filePath, $newFileName],  $purgeCache)
+```
+
+This will rename a file. This method accepts the source file's path, new file name and an optional parameter
+boolean to purge cache
+
+
+
+**Parameters**
+
+* `() $parameter[$filePath, $newFileName]`
+* `() $purgeCache`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
 ### ImageKit::renameFile
 
 **Description**
@@ -804,6 +1083,59 @@ boolean to purge cache
 * `() $filePath`
 * `() $newFileName`
 * `() $purgeCache`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
+### ImageKit::restoreFileVersion
+
+**Description**
+
+```php
+public restoreFileVersion ( $parameter[$fileId, $versionId])
+```
+
+This will Restore file version to a different version of a file. This method accepts the fileId and versionId
+
+
+
+**Parameters**
+
+* `() $parameter[$fileId, $versionId]`
+
+**Return Values**
+
+`\Response`
+
+
+
+
+<hr />
+
+
+### ImageKit::updateCustomMetadataField
+
+**Description**
+
+```php
+public updateCustomMetadataField ( $id,  $parameter[$name,$label,$schema])
+```
+
+Update custom metadata field using this API.
+
+
+
+**Parameters**
+
+* `() $id`
+* `() $parameter[$name,$label,$schema]`
 
 **Return Values**
 
@@ -881,8 +1213,7 @@ public upload (array $options)
 
 You can upload files to ImageKit.io media library from your server-side using private API key authentication.
 
-File size limit
-The maximum upload file size is limited to 25MB.
+
 
 **Parameters**
 
@@ -908,8 +1239,7 @@ public uploadFile (array $options)
 
 You can upload files to ImageKit.io media library from your server-side using private API key authentication.
 
-File size limit
-The maximum upload file size is limited to 25MB.
+
 
 **Parameters**
 
@@ -935,8 +1265,7 @@ public uploadFiles (array $options)
 
 You can upload files to ImageKit.io media library from your server-side using private API key authentication.
 
-File size limit
-The maximum upload file size is limited to 25MB.
+
 
 **Parameters**
 
