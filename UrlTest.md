@@ -52,6 +52,7 @@ PHPUnit\Framework\TestCase
 |[testUrlOverLayX](#urltesttesturloverlayx)||
 |[testUrlPathMergeQueryParams](#urltesttesturlpathmergequeryparams)||
 |[testUrlPathTransformationQuery](#urltesttesturlpathtransformationquery)||
+|[testUrlRaw](#urltesttesturlraw)||
 |[testUrlSignedUrl](#urltesttesturlsignedurl)||
 |[testUrlSignedUrlWithEmptyExpiryString](#urltesttesturlsignedurlwithemptyexpirystring)||
 |[testUrlSignedUrlWithExpiry](#urltesttesturlsignedurlwithexpiry)||
@@ -1266,6 +1267,30 @@ exactly $count times.|
 
 ```php
  testUrlPathTransformationQuery (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### UrlTest::testUrlRaw
+
+**Description**
+
+```php
+ testUrlRaw (void)
 ```
 
 

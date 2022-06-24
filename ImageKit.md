@@ -1042,7 +1042,7 @@ Get the status of submitted purge request.
 **Description**
 
 ```php
-public rename ( $parameter[$filePath, $newFileName],  $purgeCache)
+public rename ( $parameter[$filePath, $newFileNamem, $purgeCache])
 ```
 
 This will rename a file. This method accepts the source file's path, new file name and an optional parameter
@@ -1052,8 +1052,7 @@ boolean to purge cache
 
 **Parameters**
 
-* `() $parameter[$filePath, $newFileName]`
-* `() $purgeCache`
+* `() $parameter[$filePath, $newFileNamem, $purgeCache]`
 
 **Return Values**
 
