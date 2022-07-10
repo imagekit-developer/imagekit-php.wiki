@@ -37,13 +37,14 @@ PHPUnit\Framework\TestCase
 |[testCopyFileInvalidParameter](#filetesttestcopyfileinvalidparameter)||
 |[testCopyFileMissingDestinationPath](#filetesttestcopyfilemissingdestinationpath)||
 |[testCopyFileMissingSourceFilePath](#filetesttestcopyfilemissingsourcefilepath)||
-|[testCopyFileNullIncludeVersions](#filetesttestcopyfilenullincludeversions)||
+|[testCopyFileWithoutIncludeFileVersions](#filetesttestcopyfilewithoutincludefileversions)||
 |[testDeleteFileVersion](#filetesttestdeletefileversion)||
 |[testDeleteFileVersionWithMissingFileId](#filetesttestdeletefileversionwithmissingfileid)||
 |[testDeleteFileVersionWithMissingVisionId](#filetesttestdeletefileversionwithmissingvisionid)||
 |[testDeleteSingleFile](#filetesttestdeletesinglefile)||
 |[testDeleteSingleFileMissingFileId](#filetesttestdeletesinglefilemissingfileid)||
 |[testGetFileDetails](#filetesttestgetfiledetails)||
+|[testGetFileDetailsWithError](#filetesttestgetfiledetailswitherror)||
 |[testGetFileDetailsWithMissingFileId](#filetesttestgetfiledetailswithmissingfileid)||
 |[testGetFileMetadataUsingFileId](#filetesttestgetfilemetadatausingfileid)||
 |[testGetFileMetadataUsingFileIdWithMissingFileId](#filetesttestgetfilemetadatausingfileidwithmissingfileid)||
@@ -56,6 +57,7 @@ PHPUnit\Framework\TestCase
 |[testGetFileVersions](#filetesttestgetfileversions)||
 |[testGetFileVersionsWithMissingFileId](#filetesttestgetfileversionswithmissingfileid)||
 |[testListFiles](#filetesttestlistfiles)||
+|[testListFilesWithEmptyOptions](#filetesttestlistfileswithemptyoptions)||
 |[testListFilesWithInvalidOptions](#filetesttestlistfileswithinvalidoptions)||
 |[testListFilesWithOptions](#filetesttestlistfileswithoptions)||
 |[testMoveFile](#filetesttestmovefile)||
@@ -68,6 +70,7 @@ PHPUnit\Framework\TestCase
 |[testRenameFileWithMissingFilePath](#filetesttestrenamefilewithmissingfilepath)||
 |[testRenameFileWithMissingNewFileName](#filetesttestrenamefilewithmissingnewfilename)||
 |[testRenameFileWithNonArrayParameter](#filetesttestrenamefilewithnonarrayparameter)||
+|[testRenameFileWithoutPurgeCache](#filetesttestrenamefilewithoutpurgecache)||
 |[testRestoreFileVersion](#filetesttestrestorefileversion)||
 |[testRestoreFileVersionWithEmptyArrayParameter](#filetesttestrestorefileversionwithemptyarrayparameter)||
 |[testRestoreFileVersionWithInvalidRequest](#filetesttestrestorefileversionwithinvalidrequest)||
@@ -75,6 +78,8 @@ PHPUnit\Framework\TestCase
 |[testRestoreFileVersionWithMissingVersionId](#filetesttestrestorefileversionwithmissingversionid)||
 |[testRestoreFileVersionWithNonArrayParameter](#filetesttestrestorefileversionwithnonarrayparameter)||
 |[testUpdateFileDetails](#filetesttestupdatefiledetails)||
+|[testUpdateFileDetailsWithError](#filetesttestupdatefiledetailswitherror)||
+|[testUpdateFileDetailsWithInvalidTags](#filetesttestupdatefiledetailswithinvalidtags)||
 |[testUpdateFileDetailsWithInvalidUpdateData](#filetesttestupdatefiledetailswithinvalidupdatedata)||
 |[testUpdateFileDetailsWithMissingFileId](#filetesttestupdatefiledetailswithmissingfileid)||
 
@@ -937,12 +942,12 @@ exactly $count times.|
 <hr />
 
 
-### FileTest::testCopyFileNullIncludeVersions
+### FileTest::testCopyFileWithoutIncludeFileVersions
 
 **Description**
 
 ```php
- testCopyFileNullIncludeVersions (void)
+ testCopyFileWithoutIncludeFileVersions (void)
 ```
 
 
@@ -1087,6 +1092,30 @@ exactly $count times.|
 
 ```php
  testGetFileDetails (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testGetFileDetailsWithError
+
+**Description**
+
+```php
+ testGetFileDetailsWithError (void)
 ```
 
 
@@ -1393,6 +1422,30 @@ exactly $count times.|
 <hr />
 
 
+### FileTest::testListFilesWithEmptyOptions
+
+**Description**
+
+```php
+ testListFilesWithEmptyOptions (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
 ### FileTest::testListFilesWithInvalidOptions
 
 **Description**
@@ -1681,6 +1734,30 @@ exactly $count times.|
 <hr />
 
 
+### FileTest::testRenameFileWithoutPurgeCache
+
+**Description**
+
+```php
+ testRenameFileWithoutPurgeCache (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
 ### FileTest::testRestoreFileVersion
 
 **Description**
@@ -1831,6 +1908,54 @@ exactly $count times.|
 
 ```php
  testUpdateFileDetails (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testUpdateFileDetailsWithError
+
+**Description**
+
+```php
+ testUpdateFileDetailsWithError (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FileTest::testUpdateFileDetailsWithInvalidTags
+
+**Description**
+
+```php
+ testUpdateFileDetailsWithInvalidTags (void)
 ```
 
 

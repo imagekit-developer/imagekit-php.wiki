@@ -21,6 +21,7 @@ PHPUnit\Framework\TestCase
 |[testCopyFolderWithMissingDestinationPath](#foldertesttestcopyfolderwithmissingdestinationpath)||
 |[testCopyFolderWithMissingSourceFolderPath](#foldertesttestcopyfolderwithmissingsourcefolderpath)||
 |[testCopyFolderWithNullIncludeVersions](#foldertesttestcopyfolderwithnullincludeversions)||
+|[testCopyFolderWithoutIncludeFileVersions](#foldertesttestcopyfolderwithoutincludefileversions)||
 |[testCreateFolder](#foldertesttestcreatefolder)||
 |[testCreateFolderInvalidRequest](#foldertesttestcreatefolderinvalidrequest)||
 |[testCreateFolderWithEmptyArrayParameter](#foldertesttestcreatefolderwithemptyarrayparameter)||
@@ -493,6 +494,30 @@ exactly $count times.|
 
 ```php
  testCopyFolderWithNullIncludeVersions (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### FolderTest::testCopyFolderWithoutIncludeFileVersions
+
+**Description**
+
+```php
+ testCopyFolderWithoutIncludeFileVersions (void)
 ```
 
 

@@ -15,13 +15,16 @@ PHPUnit\Framework\TestCase
 | Name | Description |
 |------|-------------|
 |[testFileUploadBareMinimumRequest](#uploadtesttestfileuploadbareminimumrequest)||
+|[testFileUploadCustomCoordinatesAsArray](#uploadtesttestfileuploadcustomcoordinatesasarray)||
 |[testFileUploadIfInvalidUploadParams](#uploadtesttestfileuploadifinvaliduploadparams)||
 |[testFileUploadIfMissingFile](#uploadtesttestfileuploadifmissingfile)||
 |[testFileUploadIfMissingFileName](#uploadtesttestfileuploadifmissingfilename)||
 |[testFileUploadIfSuccessful](#uploadtesttestfileuploadifsuccessful)||
-|[testFileUploadIfSuccessfulWithAllParameters](#uploadtesttestfileuploadifsuccessfulwithallparameters)||
 |[testFileUploadMissingIsPrivateFileUseUniqueFileName](#uploadtesttestfileuploadmissingisprivatefileuseuniquefilename)||
 |[testFileUploadMissingUseUniqueFileName](#uploadtesttestfileuploadmissinguseuniquefilename)||
+|[testFileUploadResponseFieldsAsArray](#uploadtesttestfileuploadresponsefieldsasarray)||
+|[testFileUploadTagsAsArray](#uploadtesttestfileuploadtagsasarray)||
+|[testServerSideError](#uploadtesttestserversideerror)||
 
 ## Inherited methods
 
@@ -354,6 +357,30 @@ exactly $count times.|
 <hr />
 
 
+### UploadTest::testFileUploadCustomCoordinatesAsArray
+
+**Description**
+
+```php
+ testFileUploadCustomCoordinatesAsArray (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
 ### UploadTest::testFileUploadIfInvalidUploadParams
 
 **Description**
@@ -450,30 +477,6 @@ exactly $count times.|
 <hr />
 
 
-### UploadTest::testFileUploadIfSuccessfulWithAllParameters
-
-**Description**
-
-```php
- testFileUploadIfSuccessfulWithAllParameters (void)
-```
-
-
-
-
-
-**Parameters**
-
-`This function has no parameters.`
-
-**Return Values**
-
-`void`
-
-
-<hr />
-
-
 ### UploadTest::testFileUploadMissingIsPrivateFileUseUniqueFileName
 
 **Description**
@@ -504,6 +507,78 @@ exactly $count times.|
 
 ```php
  testFileUploadMissingUseUniqueFileName (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### UploadTest::testFileUploadResponseFieldsAsArray
+
+**Description**
+
+```php
+ testFileUploadResponseFieldsAsArray (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### UploadTest::testFileUploadTagsAsArray
+
+**Description**
+
+```php
+ testFileUploadTagsAsArray (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### UploadTest::testServerSideError
+
+**Description**
+
+```php
+ testServerSideError (void)
 ```
 
 

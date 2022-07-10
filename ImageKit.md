@@ -247,7 +247,7 @@ array of tags that have to be removed to those files.
 **Description**
 
 ```php
-public copy ( $parameter['sourceFilePath','destinationPath','includeVersions'])
+public copy ( $parameter['sourceFilePath','destinationPath','includeFileVersions'])
 ```
 
 This will copy a file from one location to another. This method accepts an array of source file's path, destination path and boolean to include versions or not
@@ -257,7 +257,7 @@ folder path.
 
 **Parameters**
 
-* `() $parameter['sourceFilePath','destinationPath','includeVersions']`
+* `() $parameter['sourceFilePath','destinationPath','includeFileVersions']`
 
 **Return Values**
 
@@ -274,7 +274,7 @@ folder path.
 **Description**
 
 ```php
-public copyFile ( $sourceFilePath,  $destinationPath,  $includeVersions)
+public copyFile ( $sourceFilePath,  $destinationPath,  $includeFileVersions)
 ```
 
 This will copy a file from one location to another. This method accepts an array of source file's path, destination path and boolean to include versions or not
@@ -286,7 +286,7 @@ folder path.
 
 * `() $sourceFilePath`
 * `() $destinationPath`
-* `() $includeVersions`
+* `() $includeFileVersions`
 
 **Return Values**
 
@@ -303,7 +303,7 @@ folder path.
 **Description**
 
 ```php
-public copyFolder ( $parameter[$sourceFolderPath, $destinationPath, includeVersions])
+public copyFolder ( $parameter[$sourceFolderPath, $destinationPath, includeFileVersions])
 ```
 
 This will copy a folder from one location to another. This method accepts an array of source folder's path, destination path and boolean to include versions or not.
@@ -312,7 +312,7 @@ This will copy a folder from one location to another. This method accepts an arr
 
 **Parameters**
 
-* `() $parameter[$sourceFolderPath, $destinationPath, includeVersions]`
+* `() $parameter[$sourceFolderPath, $destinationPath, includeFileVersions]`
 
 **Return Values**
 
