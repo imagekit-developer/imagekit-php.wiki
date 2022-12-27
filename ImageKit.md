@@ -12,17 +12,13 @@ Imagekit Class
 | Name | Description |
 |------|-------------|
 |[__construct](#imagekit__construct)|ImageKit Client Constructor|
-|[bulkAddTags](#imagekitbulkaddtags)|Add tags to multiple files in a single request. The method accepts an array of fileIDs of the files and an
-array of tags that have to be added to those files.|
+|[bulkAddTags](#imagekitbulkaddtags)|Add tags to multiple files in a single request. The method accepts an array of fileIDs of the files and an array of tags that have to be added to those files.|
 |[bulkDeleteFiles](#imagekitbulkdeletefiles)|Delete multiple files. The method accepts an array of file IDs of the files that have to be deleted.|
 |[bulkFileDeleteByIds](#imagekitbulkfiledeletebyids)|Delete multiple files. The method accepts an array of file IDs of the files that have to be deleted.|
 |[bulkRemoveAITags](#imagekitbulkremoveaitags)|Remove AI tags from multiple files in a single request. The method accepts an array of fileIDs of the files and an array of tags that have to be removed to those files.|
-|[bulkRemoveTags](#imagekitbulkremovetags)|Remove tags to multiple files in a single request. The method accepts an array of fileIDs of the files and an
-array of tags that have to be removed to those files.|
-|[copy](#imagekitcopy)|This will copy a file from one location to another. This method accepts an array of source file's path, destination path and boolean to include versions or not
-folder path.|
-|[copyFile](#imagekitcopyfile)|This will copy a file from one location to another. This method accepts an array of source file's path, destination path and boolean to include versions or not
-folder path.|
+|[bulkRemoveTags](#imagekitbulkremovetags)|Remove tags to multiple files in a single request. The method accepts an array of fileIDs of the files and an array of tags that have to be removed to those files.|
+|[copy](#imagekitcopy)|This will copy a file from one location to another. This method accepts an array of source file's path, destination path and boolean to include versions or not folder path.|
+|[copyFile](#imagekitcopyfile)|This will copy a file from one location to another. This method accepts an array of source file's path, destination path and boolean to include versions or not folder path.|
 |[copyFolder](#imagekitcopyfolder)|This will copy a folder from one location to another. This method accepts an array of source folder's path, destination path and boolean to include versions or not.|
 |[createCustomMetadataField](#imagekitcreatecustommetadatafield)|Create custom metadata field using this API.|
 |[createFolder](#imagekitcreatefolder)|This will create a new folder. This method accepts folder name and parent folder path in an array.|
@@ -42,23 +38,17 @@ folder path.|
 |[getMetaData](#imagekitgetmetadata)|Get image exif, pHash and other metadata for uploaded files in ImageKit.io media library using this API.|
 |[getPurgeCacheStatus](#imagekitgetpurgecachestatus)|Get the status of submitted purge request.|
 |[listFiles](#imagekitlistfiles)|This API can list all the uploaded files in your ImageKit.io media library.|
-|[move](#imagekitmove)|This will move a file from one location to another. This method accepts an array containing source file's path and destination path
-folder path.|
-|[moveFile](#imagekitmovefile)|This will move a file from one location to another. This method accepts an array containing source file's path and destination path
-folder path.|
-|[moveFolder](#imagekitmovefolder)|This will move a folder from one location to another. This method accepts the source folder's path
-and destination folder path in an array.|
-|[pHashDistance](#imagekitphashdistance)|Using pHash to find similar or duplicate images
-The hamming distance between two pHash values determines how similar or different the images are.|
+|[move](#imagekitmove)|This will move a file from one location to another. This method accepts an array containing source file's path and destination path folder path.|
+|[moveFile](#imagekitmovefile)|This will move a file from one location to another. This method accepts an array containing source file's path and destination path folder path.|
+|[moveFolder](#imagekitmovefolder)|This will move a folder from one location to another. This method accepts the source folder's path and destination folder path in an array.|
+|[pHashDistance](#imagekitphashdistance)|Using pHash to find similar or duplicate images The hamming distance between two pHash values determines how similar or different the images are.|
 |[purgeCache](#imagekitpurgecache)|This will purge CDN and ImageKit.io internal cache.|
 |[purgeCacheApi](#imagekitpurgecacheapi)|This will purge CDN and ImageKit.io internal cache.|
 |[purgeCacheStatus](#imagekitpurgecachestatus)|Get the status of submitted purge request.|
 |[purgeFileCacheApi](#imagekitpurgefilecacheapi)|This will purge CDN and ImageKit.io internal cache.|
 |[purgeFileCacheApiStatus](#imagekitpurgefilecacheapistatus)|Get the status of submitted purge request.|
-|[rename](#imagekitrename)|This will rename a file. This method accepts the source file's path, new file name and an optional parameter
-boolean to purge cache|
-|[renameFile](#imagekitrenamefile)|This will rename a file. This method accepts the source file's path, new file name and an optional parameter
-boolean to purge cache|
+|[rename](#imagekitrename)|This will rename a file. This method accepts the source file's path, new file name and an optional parameter boolean to purge cache|
+|[renameFile](#imagekitrenamefile)|This will rename a file. This method accepts the source file's path, new file name and an optional parameter boolean to purge cache|
 |[restoreFileVersion](#imagekitrestorefileversion)|This will Restore file version to a different version of a file. This method accepts the fileId and versionId|
 |[updateCustomMetadataField](#imagekitupdatecustommetadatafield)|Update custom metadata field using this API.|
 |[updateDetails](#imagekitupdatedetails)|Update file details such as tags and customCoordinates attribute using update file detail API.|
@@ -115,8 +105,7 @@ a query parameter.
 public bulkAddTags (array<int,string> $fileIds, array<int,string> $tags)
 ```
 
-Add tags to multiple files in a single request. The method accepts an array of fileIDs of the files and an
-array of tags that have to be added to those files.
+Add tags to multiple files in a single request. The method accepts an array of fileIDs of the files and an array of tags that have to be added to those files.
 
 
 
@@ -222,8 +211,7 @@ Remove AI tags from multiple files in a single request. The method accepts an ar
 public bulkRemoveTags (array<int,string> $fileIds, array<int,string> $tags)
 ```
 
-Remove tags to multiple files in a single request. The method accepts an array of fileIDs of the files and an
-array of tags that have to be removed to those files.
+Remove tags to multiple files in a single request. The method accepts an array of fileIDs of the files and an array of tags that have to be removed to those files.
 
 
 
@@ -250,8 +238,7 @@ array of tags that have to be removed to those files.
 public copy ( $parameter['sourceFilePath','destinationPath','includeFileVersions'])
 ```
 
-This will copy a file from one location to another. This method accepts an array of source file's path, destination path and boolean to include versions or not
-folder path.
+This will copy a file from one location to another. This method accepts an array of source file's path, destination path and boolean to include versions or not folder path.
 
 
 
@@ -277,8 +264,7 @@ folder path.
 public copyFile ( $sourceFilePath,  $destinationPath,  $includeFileVersions)
 ```
 
-This will copy a file from one location to another. This method accepts an array of source file's path, destination path and boolean to include versions or not
-folder path.
+This will copy a file from one location to another. This method accepts an array of source file's path, destination path and boolean to include versions or not folder path.
 
 
 
@@ -802,8 +788,7 @@ For searching and filtering, you can use query parameters as described below.
 public move ( $parameter['sourceFilePath','destinationPath'])
 ```
 
-This will move a file from one location to another. This method accepts an array containing source file's path and destination path
-folder path.
+This will move a file from one location to another. This method accepts an array containing source file's path and destination path folder path.
 
 
 
@@ -829,8 +814,7 @@ folder path.
 public moveFile ( $sourceFilePath,  $destinationPath,  $includeVersions)
 ```
 
-This will move a file from one location to another. This method accepts an array containing source file's path and destination path
-folder path.
+This will move a file from one location to another. This method accepts an array containing source file's path and destination path folder path.
 
 
 
@@ -858,8 +842,7 @@ folder path.
 public moveFolder ( $parameter[$sourceFolderPath, $destinationPath])
 ```
 
-This will move a folder from one location to another. This method accepts the source folder's path
-and destination folder path in an array.
+This will move a folder from one location to another. This method accepts the source folder's path and destination folder path in an array.
 
 
 
@@ -885,8 +868,7 @@ and destination folder path in an array.
 public pHashDistance (string $firstPHash, string $secondPHash)
 ```
 
-Using pHash to find similar or duplicate images
-The hamming distance between two pHash values determines how similar or different the images are.
+Using pHash to find similar or duplicate images The hamming distance between two pHash values determines how similar or different the images are.
 
 The pHash value returned by ImageKit.io metadata API is a hexadecimal string of 64bit pHash. The distance
 between two hash can be between 0 and 64. A lower distance means similar images. If the distance is 0,
@@ -1045,8 +1027,7 @@ Get the status of submitted purge request.
 public rename ( $parameter[$filePath, $newFileNamem, $purgeCache])
 ```
 
-This will rename a file. This method accepts the source file's path, new file name and an optional parameter
-boolean to purge cache
+This will rename a file. This method accepts the source file's path, new file name and an optional parameter boolean to purge cache
 
 
 
@@ -1072,8 +1053,7 @@ boolean to purge cache
 public renameFile ( $filePath,  $newFileName,  $purgeCache)
 ```
 
-This will rename a file. This method accepts the source file's path, new file name and an optional parameter
-boolean to purge cache
+This will rename a file. This method accepts the source file's path, new file name and an optional parameter boolean to purge cache
 
 
 

@@ -56,7 +56,12 @@ PHPUnit\Framework\TestCase
 |[testUrlSignedUrl](#urltesttesturlsignedurl)||
 |[testUrlSignedUrlWithEmptyExpiryString](#urltesttesturlsignedurlwithemptyexpirystring)||
 |[testUrlSignedUrlWithExpiry](#urltesttesturlsignedurlwithexpiry)||
+|[testUrlSignedUrlWithExpiryWithQueryParameters](#urltesttesturlsignedurlwithexpirywithqueryparameters)||
+|[testUrlSignedUrlWithExpiryWithTransformation](#urltesttesturlsignedurlwithexpirywithtransformation)||
+|[testUrlSignedUrlWithExpiryWithTransformationWithQueryParameters](#urltesttesturlsignedurlwithexpirywithtransformationwithqueryparameters)||
 |[testUrlSignedUrlWithInvalidExpiryString](#urltesttesturlsignedurlwithinvalidexpirystring)||
+|[testUrlSignedUrlWithoutExpiry](#urltesttesturlsignedurlwithoutexpiry)||
+|[testUrlSignedUrlWithoutExpiryWithTransformationWithQueryParameters](#urltesttesturlsignedurlwithoutexpirywithtransformationwithqueryparameters)||
 |[testUrlSrcMergeQueryParams](#urltesttesturlsrcmergequeryparams)||
 |[testUrlSrcTransformation](#urltesttesturlsrctransformation)||
 |[testUrlSrcTransformationQuery](#urltesttesturlsrctransformationquery)||
@@ -1381,12 +1386,132 @@ exactly $count times.|
 <hr />
 
 
+### UrlTest::testUrlSignedUrlWithExpiryWithQueryParameters
+
+**Description**
+
+```php
+ testUrlSignedUrlWithExpiryWithQueryParameters (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### UrlTest::testUrlSignedUrlWithExpiryWithTransformation
+
+**Description**
+
+```php
+ testUrlSignedUrlWithExpiryWithTransformation (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### UrlTest::testUrlSignedUrlWithExpiryWithTransformationWithQueryParameters
+
+**Description**
+
+```php
+ testUrlSignedUrlWithExpiryWithTransformationWithQueryParameters (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
 ### UrlTest::testUrlSignedUrlWithInvalidExpiryString
 
 **Description**
 
 ```php
  testUrlSignedUrlWithInvalidExpiryString (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### UrlTest::testUrlSignedUrlWithoutExpiry
+
+**Description**
+
+```php
+ testUrlSignedUrlWithoutExpiry (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### UrlTest::testUrlSignedUrlWithoutExpiryWithTransformationWithQueryParameters
+
+**Description**
+
+```php
+ testUrlSignedUrlWithoutExpiryWithTransformationWithQueryParameters (void)
 ```
 
 
