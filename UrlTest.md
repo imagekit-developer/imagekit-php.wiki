@@ -49,7 +49,6 @@ PHPUnit\Framework\TestCase
 |[testUrlNullParametersWithPath](#urltesttesturlnullparameterswithpath)||
 |[testUrlOverLayImage](#urltesttesturloverlayimage)||
 |[testUrlOverLayImageWithPath](#urltesttesturloverlayimagewithpath)||
-|[testUrlOverLayX](#urltesttesturloverlayx)||
 |[testUrlPathMergeQueryParams](#urltesttesturlpathmergequeryparams)||
 |[testUrlPathTransformationQuery](#urltesttesturlpathtransformationquery)||
 |[testUrlRaw](#urltesttesturlraw)||
@@ -1200,30 +1199,6 @@ exactly $count times.|
 
 ```php
  testUrlOverLayImageWithPath (void)
-```
-
-
-
-
-
-**Parameters**
-
-`This function has no parameters.`
-
-**Return Values**
-
-`void`
-
-
-<hr />
-
-
-### UrlTest::testUrlOverLayX
-
-**Description**
-
-```php
- testUrlOverLayX (void)
 ```
 
 

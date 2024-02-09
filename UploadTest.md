@@ -24,6 +24,12 @@ PHPUnit\Framework\TestCase
 |[testFileUploadMissingUseUniqueFileName](#uploadtesttestfileuploadmissinguseuniquefilename)||
 |[testFileUploadResponseFieldsAsArray](#uploadtesttestfileuploadresponsefieldsasarray)||
 |[testFileUploadTagsAsArray](#uploadtesttestfileuploadtagsasarray)||
+|[testFileUploadWithInvalidAbsTypePostTransformation](#uploadtesttestfileuploadwithinvalidabstypeposttransformation)||
+|[testFileUploadWithInvalidPreTransformation](#uploadtesttestfileuploadwithinvalidpretransformation)||
+|[testFileUploadWithInvalidTransformation](#uploadtesttestfileuploadwithinvalidtransformation)||
+|[testFileUploadWithInvalidTransformationTypePostTransformation](#uploadtesttestfileuploadwithinvalidtransformationtypeposttransformation)||
+|[testFileUploadWithOnlyPostTransformationIfSuccessful](#uploadtesttestfileuploadwithonlyposttransformationifsuccessful)||
+|[testFileUploadWithOnlyPreTransformationIfSuccessful](#uploadtesttestfileuploadwithonlypretransformationifsuccessful)||
 |[testServerSideError](#uploadtesttestserversideerror)||
 
 ## Inherited methods
@@ -555,6 +561,150 @@ exactly $count times.|
 
 ```php
  testFileUploadTagsAsArray (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### UploadTest::testFileUploadWithInvalidAbsTypePostTransformation
+
+**Description**
+
+```php
+ testFileUploadWithInvalidAbsTypePostTransformation (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### UploadTest::testFileUploadWithInvalidPreTransformation
+
+**Description**
+
+```php
+ testFileUploadWithInvalidPreTransformation (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### UploadTest::testFileUploadWithInvalidTransformation
+
+**Description**
+
+```php
+ testFileUploadWithInvalidTransformation (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### UploadTest::testFileUploadWithInvalidTransformationTypePostTransformation
+
+**Description**
+
+```php
+ testFileUploadWithInvalidTransformationTypePostTransformation (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### UploadTest::testFileUploadWithOnlyPostTransformationIfSuccessful
+
+**Description**
+
+```php
+ testFileUploadWithOnlyPostTransformationIfSuccessful (void)
+```
+
+
+
+
+
+**Parameters**
+
+`This function has no parameters.`
+
+**Return Values**
+
+`void`
+
+
+<hr />
+
+
+### UploadTest::testFileUploadWithOnlyPreTransformationIfSuccessful
+
+**Description**
+
+```php
+ testFileUploadWithOnlyPreTransformationIfSuccessful (void)
 ```
 
 
